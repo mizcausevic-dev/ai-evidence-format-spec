@@ -48,7 +48,7 @@ The format **reuses** Schema.org wherever it fits, but it is not a subset of any
 
 Two implementations emit spec-valid objects whose `content_hash` is byte-identical (via the §5.1 canonicalization) and which validate against [`evidence.schema.json`](evidence.schema.json):
 
-- [**ai-evidence-block**](https://github.com/mizcausevic-dev/ai-evidence-block) — **WordPress**: a Gutenberg block + inline format that mark per-claim provenance from the editor, rendering an evidence card + schema.org `CreativeWork` JSON-LD + the evidence object.
+- **ai-evidence-block** — **WordPress**: a Gutenberg block + inline format that mark per-claim provenance from the editor, rendering an evidence card + schema.org `CreativeWork` JSON-LD + the evidence object.
 - [**ai-evidence-webflow**](https://github.com/mizcausevic-dev/ai-evidence-webflow) — **Webflow**: a zero-dependency drop-in library driven by `data-aeb-*` attributes (set in the Designer or bound to CMS fields), emitting the same three outputs client-side. [Live demo](https://mizcausevic-dev.github.io/ai-evidence-webflow/demo/).
 
 ## Files in this repo
@@ -75,7 +75,7 @@ A family of open specifications for the answer-engine era. Each spec is a self-c
 | [Prompt Provenance](https://github.com/mizcausevic-dev/prompt-provenance-spec) | Versioned, lineaged, reviewable LLM prompt records |
 | [Agent Cards](https://github.com/mizcausevic-dev/agent-cards-spec) | Declarative agent capability and refusal disclosure |
 | **[AI Evidence Format](https://github.com/mizcausevic-dev/ai-evidence-format-spec)** | Structured citations that travel with LLM-generated claims |
-| [MCP Tool Cards](https://github.com/mizcausevic-dev/mcp-tool-card-spec) | Per-tool disclosure layered on Model Context Protocol servers |
+| [MCP Tool Cards](https://toolcards.kineticgain.com/) | Per-tool disclosure layered on Model Context Protocol servers |
 
 ---
 
